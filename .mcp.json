@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "exa": {
+      "type": "http",
+      "url": "https://mcp.exa.ai/mcp",
+      "headers": {
+        "x-api-key": "${EXA_API_KEY}"
+      }
+    },
+    "grok-search": {
+      "command": "npx",
+      "args": ["grok-search-mcp"],
+      "env": {
+        "XAI_API_KEY": "${XAI_API_KEY}"
+      }
+    },
+    "unipile": {
+      "command": "uvx",
+      "args": ["unipile-linkedin-mcp"],
+      "env": {
+        "UNIPILE_DSN": "${UNIPILE_BASE_URL}",
+        "UNIPILE_API_KEY": "${UNIPILE_API_KEY}",
+        "UNIPILE_ACCOUNT_ID": "${UNIPILE_ACCOUNT_ID}"
+      }
+    }
+  }
+}

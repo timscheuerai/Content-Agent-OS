@@ -1,0 +1,43 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:output/research",
+      "color": { "a": 1, "rgb": 6737151 }
+    },
+    {
+      "query": "path:output/ideas",
+      "color": { "a": 1, "rgb": 16755200 }
+    },
+    {
+      "query": "path:output/drafts",
+      "color": { "a": 1, "rgb": 10066227 }
+    },
+    {
+      "query": "path:output/refined OR path:output/repurposed",
+      "color": { "a": 1, "rgb": 14701138 }
+    },
+    {
+      "query": "path:reference",
+      "color": { "a": 1, "rgb": 10855845 }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.15,
+  "close": true
+}

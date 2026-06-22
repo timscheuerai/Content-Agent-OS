@@ -102,10 +102,35 @@ If you see research output, everything is connected.
 
 ## 5. Open in Obsidian (Optional)
 
+The vault config ships with the repo (`.obsidian/`), so it opens **pre-configured** — graph view,
+backlinks, tags, search, and Bases are already on. No plugin setup needed.
+
 1. Open Obsidian
 2. "Open folder as vault" → select the `Content-Agent-OS` directory
-3. You'll see `pipeline.md` as your content kanban board
-4. All output files are linked with `[[wikilinks]]`
+3. You'll see `pipeline.md` as your content tracker; the **graph view** colour-codes notes by stage
+   (research / ideas / drafts / refined / reference)
+4. All output files are linked with `[[wikilinks]]`; new attachments land in `attachments/`
+
+> Want a drag-and-drop Kanban over your pipeline? Install the community plugin **Base Board**
+> (Settings → Community plugins) — it builds a board from the `status` frontmatter on your output
+> files. It's optional and left uninstalled so this repo ships no third-party plugin code.
+
+## 6. Local search with qmd (Optional)
+
+For fast semantic + keyword search over everything you've written — and so agents can search your
+back catalogue via `mcp__qmd__*`:
+
+```bash
+./scripts/qmd-setup.sh
+```
+
+First run installs [`qmd`](https://www.npmjs.com/package/@tobilu/qmd) and downloads ~2GB of models
+(cached). It registers collections over `output/` and `reference/`, embeds them, and installs a
+post-commit hook that re-indexes automatically. Then:
+
+```bash
+qmd query "hooks that landed for AI tooling posts"
+```
 
 ## Content Workflow
 

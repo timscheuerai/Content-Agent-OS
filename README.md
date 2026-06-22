@@ -2,7 +2,7 @@
 
 An open-source content creation system powered by [Claude Code](https://docs.anthropic.com/en/docs/claude-code). Research topics, generate ideas, and draft high-performing content for LinkedIn and X — all from your terminal.
 
-Built as an [Obsidian](https://obsidian.md) vault so every piece of content is a linked markdown file you own.
+Built as an [Obsidian](https://obsidian.md) vault so every piece of content is a linked markdown file you own. The vault is **pre-configured out of the box** — open the folder in Obsidian and graph view, backlinks, tags, search, and Bases just work (no plugin setup). Optional [qmd](https://www.npmjs.com/package/@tobilu/qmd) local search indexes your whole back catalogue for the terminal and for agents.
 
 ## How It Works
 
@@ -49,6 +49,7 @@ Every file flows through `pipeline.md` which acts as a kanban board in Obsidian.
 ├── CLAUDE.md                    # System prompt — content agent instructions
 ├── pipeline.md                  # Kanban-style content tracker
 ├── .mcp.json                    # MCP server configuration
+├── .obsidian/                   # Pre-configured Obsidian vault (graph, backlinks, search, Bases)
 ├── .claude/skills/              # 9 slash command definitions
 │   ├── research/SKILL.md
 │   ├── ideate/SKILL.md
@@ -64,7 +65,10 @@ Every file flows through `pipeline.md` which acts as a kanban board in Obsidian.
 │   ├── linkedin-examples.md
 │   └── x-examples.md
 ├── scripts/
-│   └── unipile_analytics.py     # LinkedIn analytics via Unipile API
+│   ├── unipile_analytics.py     # LinkedIn analytics via Unipile API
+│   ├── qmd-setup.sh             # optional: local semantic search over your content
+│   └── qmd-refresh.sh           # re-index helper (auto-run by a post-commit hook)
+├── attachments/                 # Pasted images/files (Obsidian attachment folder)
 └── output/                      # Generated content (Obsidian vault)
     ├── research/
     ├── ideas/
